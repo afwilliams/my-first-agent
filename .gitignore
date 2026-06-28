@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# SQLite checkpoints and local databases
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+.cache/
